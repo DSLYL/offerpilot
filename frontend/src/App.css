@@ -1,0 +1,383 @@
+/* ── Shell ── */
+.shell {
+  min-height: 100vh;
+  background: #F8FAFC;
+}
+
+/* ── Top bar ── */
+.topbar {
+  height: auto;
+  min-height: 60px;
+  padding: 12px 28px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #F1F5F9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.topbar-logo {
+  font-size: 22px;
+  color: #4F46E5;
+}
+
+.topbar h3 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.topbar-actions .signal-bell {
+  cursor: pointer;
+  font-size: 18px;
+  color: #64748B;
+  padding: 6px;
+  border-radius: 8px;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.topbar-actions .signal-bell:hover {
+  color: #4F46E5;
+  background: #EEF2FF;
+}
+
+/* ── Content ── */
+.content {
+  padding: 24px 28px;
+  max-width: 1440px;
+  overflow: hidden;
+}
+
+/* ── Stats bar ── */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 180px)) minmax(220px, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.stats > * {
+  background: #FFFFFF;
+  border: 1px solid #F1F5F9;
+  border-radius: 10px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.03);
+}
+
+.deadline {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ── Overview collapse ── */
+.overview-collapse {
+  margin-bottom: 16px;
+  background: #FFFFFF;
+  border: 1px solid #F1F5F9;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.03);
+}
+
+.overview-summary {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-size: 13px;
+}
+
+/* ── Filter bar ── */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+/* ── Kanban board ── */
+.board {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 278px;
+  gap: 14px;
+  min-height: calc(100vh - 240px);
+  overflow-x: auto;
+  padding-bottom: 16px;
+}
+
+/* ── Kanban column ── */
+.column {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 12px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.column-over {
+  background: #EEF2FF;
+  border-color: #4F46E5;
+}
+
+.column-head {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+.column-head .ant-tag {
+  margin-left: auto;
+}
+
+.column-list {
+  display: grid;
+  gap: 10px;
+}
+
+/* ── Job card ── */
+.job-card {
+  background: #FFFFFF;
+  border: 1px solid #F1F5F9;
+  border-radius: 8px;
+  padding: 12px 14px;
+  cursor: grab;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.job-card:hover {
+  border-color: #C7D2FE;
+  box-shadow: 0 2px 8px rgba(79,70,229,.08);
+}
+
+.job-card:active {
+  cursor: grabbing;
+  transform: scale(0.985);
+}
+
+.job-card.dragging {
+  opacity: 0.6;
+  z-index: 10;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+
+.job-card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.job-card .ant-typography {
+  margin-bottom: 6px;
+}
+
+/* ── Detail drawer ── */
+.full {
+  width: 100%;
+}
+
+.compact-item {
+  width: 50%;
+}
+
+.summary {
+  padding: 14px;
+  border-radius: 8px;
+  background: #F8FAFC;
+  margin-bottom: 0;
+}
+
+.artifact-section {
+  border: 1px solid #F1F5F9;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.artifact-section ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.review-meta {
+  margin: 0 !important;
+  font-size: 12px;
+  color: #94A3B8;
+}
+
+/* ── Insight panels ── */
+.insight-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.funnel-panel {
+  background: #FFFFFF;
+  border: 1px solid #F1F5F9;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.funnel-bar-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.funnel-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.funnel-label {
+  width: 52px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748B;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.funnel-bar-track {
+  flex: 1;
+  height: 14px;
+  background: #F1F5F9;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.funnel-bar-fill {
+  height: 100%;
+  background: #4F46E5;
+  border-radius: 7px;
+  min-width: 4px;
+  transition: width 0.3s ease;
+}
+
+.funnel-count {
+  width: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1E293B;
+  flex-shrink: 0;
+}
+
+.today-panel {
+  background: #FFFFFF;
+  border: 1px solid #F1F5F9;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.today-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.today-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+/* ── Stale warning ── */
+.stale-panel {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.stale-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+/* ── Signal drawer ── */
+.signal-stat-card {
+  background: #F8FAFC;
+  border: 1px solid #F1F5F9;
+  border-radius: 8px;
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.signal-stat-card .ant-typography-secondary {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+/* ── Signal chip (used in drawer and detail view) ── */
+.signal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid #F1F5F9;
+  border-radius: 6px;
+  font-size: 13px;
+  flex-wrap: wrap;
+  background: #FFFFFF;
+}
+
+.signal-subject {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Empty state ── */
+.board-empty {
+  margin-top: 80px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .insight-row {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    padding: 16px;
+  }
+}

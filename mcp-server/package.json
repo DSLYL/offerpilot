@@ -1,0 +1,37 @@
+{
+  "name": "offerpilot-mcp",
+  "version": "1.0.0",
+  "description": "OfferPilot MCP Server — 校招投递追踪工具，提供看板、状态更新和信号解析 MCP Tools",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "offerpilot-mcp": "bin/offerpilot-mcp.js",
+    "offerpilot-ui": "bin/offerpilot-ui.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "install.js",
+    "skill.md"
+  ],
+  "scripts": {
+    "postinstall": "node install.js",
+    "start": "node bin/offerpilot-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "offerpilot",
+    "campus-recruitment",
+    "job-tracker",
+    "claude-code",
+    "job-tracking"
+  ],
+  "repository": "https://github.com/user/offerpilot",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

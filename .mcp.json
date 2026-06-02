@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "offerpilot": {
+      "command": "npx",
+      "args": ["offerpilot-mcp"],
+      "description": "OfferPilot 校招投递追踪工具 — 看板、状态更新、信号解析"
+    }
+  }
+}
