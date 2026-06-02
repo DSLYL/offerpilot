@@ -56,7 +56,7 @@ function openUrl(url) {
 export async function startUI({ projectRoot, openBrowser = true }) {
   console.log("\n OfferPilot UI starting...\n");
 
-  // 1. Backend (Java + H2 内嵌数据库，无需 Docker)
+  // 1. Backend (Java + H2 内嵌数据库)
   const backendDir = resolve(projectRoot, "backend");
   if (existsSync(resolve(backendDir, "pom.xml"))) {
     console.log("▹ Starting Java backend...");
@@ -136,28 +136,6 @@ export async function initProject({ targetDir }) {
   console.log(`Creating project in ${targetDir}...\n`);
 
   mkdirSync(targetDir, { recursive: true });
-
-  // docker-compose.yml
-  writeFileSync(
-    resolve(targetDir, "docker-compose.yml"),
-    `services:
-  mysql:
-    image: mysql:8.4
-    environment:
-      MYSQL_ROOT_PASSWORD: \${OFFERPILOT_MYSQL_ROOT_PASSWORD:-offerpilot-root}
-      MYSQL_DATABASE: offerpilot
-      MYSQL_USER: \${OFFERPILOT_MYSQL_USER:-offerpilot}
-      MYSQL_PASSWORD: \${OFFERPILOT_MYSQL_PASSWORD:-offerpilot}
-    ports: ["3306:3306"]
-    volumes: [mysql_data:/var/lib/mysql]
-  redis:
-    image: redis:7.4
-    ports: ["6379:6379"]
-volumes:
-  mysql_data:
-`
-  );
-  console.log("  ✓ docker-compose.yml");
 
   // .mcp.json
   writeFileSync(

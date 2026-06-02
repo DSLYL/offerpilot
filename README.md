@@ -4,14 +4,10 @@ OfferPilot 是一个面向计算机校招生的求职作战工作台，MVP 覆�
 
 ## 技术栈
 
-- Backend: Java 21, Spring Boot 3.5.9, Spring Data JPA, MySQL 8, Redis
+- Backend: Java 21, Spring Boot 3.5.9, Spring Data JPA, H2
 - Frontend: React 19, Vite 8, TypeScript, Ant Design, dnd-kit
 
 ## 快速启动
-
-```bash
-docker compose up -d
-```
 
 后端：
 
